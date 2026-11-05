@@ -173,7 +173,7 @@
     "VERSION": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
     "SHADING_LANGUAGE_VERSION": "WebGL GLSL ES 1.0 (OpenGL ES GLSL ES 1.0 Chromium)",
     "UNMASKED_VENDOR_WEBGL": "Google Inc. (Intel)",
-    "UNMASKED_RENDERER_WEBGL": "ANGLE (Intel, Intel(R) UHD Graphics Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    "UNMASKED_RENDERER_WEBGL": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)"
    }
   },
   "webgl2": {
@@ -318,7 +318,7 @@
     "VERSION": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
     "SHADING_LANGUAGE_VERSION": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
     "UNMASKED_VENDOR_WEBGL": "Google Inc. (Intel)",
-    "UNMASKED_RENDERER_WEBGL": "ANGLE (Intel, Intel(R) UHD Graphics Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    "UNMASKED_RENDERER_WEBGL": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)"
    }
   }
  },

@@ -36,6 +36,7 @@ def main():
             os.replace(path, os.path.join(args.excluded, os.path.basename(path)))
             moved.append((os.path.basename(path), curate.renderer(profile)))
             continue
+        curate.normalize(profile)  # incl. the WebGL renderer's device id
         meta = profile.setdefault("meta", {})
         meta["gpu_vendor"] = curate.gpu_vendor(profile)
         meta["gpu_family"] = curate.gpu_family(profile)

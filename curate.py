@@ -16,6 +16,8 @@ clearcote-profile dict:
 * **`gpu_family`** — finer GPU line, so a sample can be spread across diverse hardware.
 """
 
+from angle_device_id import fix_capture_renderers
+
 _SOFTWARE = ("swiftshader", "llvmpipe", "software", "microsoft basic", "subzero")
 _VM = ("parallels", "vmware", "virtualbox", "svga", "qxl", "virgl", "gallium")
 _FAMILIES = ("RTX", "GTX", "GeForce", "NVIDIA", "Quadro", "Radeon", "AMD", "Arc",
@@ -100,4 +102,9 @@ def normalize(profile):
         gamut = css.get("color-gamut")
         if gamut in ("srgb", "p3", "rec2020"):
             css["color-gamut:%s" % gamut] = True
+    # Most of the dataset is Chrome 109-117, which printed the Windows WebGL renderer without the PCI device id
+    # ("... RTX 4070 Ti Direct3D11 ..."); Chrome 118 and later print "(0x%08X)" before "Direct3D11", so
+    # the old shape is a string the engine's own version cannot produce. Add the id real captures of
+    # that card print (angle_device_id.py, the same table the SDKs use).
+    fix_capture_renderers(profile)
     return profile

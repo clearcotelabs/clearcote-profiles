@@ -33,6 +33,8 @@ Profiles carry only **device characteristics**, which vary per machine:
 
 - GPU: WebGL unmasked vendor/renderer, the driver `getParameter` table (bit depths, aliased
   ranges, anisotropy, MAX_* limits), and the supported-extension list
+  (a renderer captured on Chrome up to 117 lacks the PCI device id Chrome 118+ prints before
+  `Direct3D11`; `normalize` adds the id real captures of that card print, see `angle_device_id.py`)
 - Screen: resolution, available area, colour depth, device-pixel-ratio, colour gamut
 - Hardware: `hardwareConcurrency`, `deviceMemory`
 - Fonts (the installed set), speech-synthesis voices, audio context sample-rate/latency
