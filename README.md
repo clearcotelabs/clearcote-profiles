@@ -14,6 +14,8 @@
 
 </div>
 
+<img src="docs/assets/how-it-helps.gif" alt="Device parts picked at random do not make a real computer. Pick a profile of a real device instead, and Clearcote shows that device's graphics card, screen, processor and fonts." width="100%" />
+
 A library of **ready-to-use device profiles** for the
 [clearcote](https://github.com/clearcotelabs/clearcote-browser) anti-detect browser, built from
 the open [chrome-fingerprints](https://github.com/Vinyzu/chrome-fingerprints) dataset of ~10k real
